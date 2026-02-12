@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valentine's Day 💕</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;700&family=Rubik:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="hearts-container"></div>
+
+    <!-- Mobile Warning Message -->
+    <div class="mobile-message" id="mobile-message">
+        <div class="mobile-content">
+            <span class="mobile-emoji">📱💕</span>
+            <p>חכמולוגית קטנה שלי, תפתחי בבקשה את הקישור מהמחשב שלך אחרת...</p>
+        </div>
+    </div>
+
+    <div class="main-content" id="main-content">
+        <h1 class="title">בו, האם תהיי הולנטיין שלי?</h1>
+        <p class="subtitle">(אחרת אין בובה 😗)</p>
+        <div class="buttons-container">
+            <button class="btn btn-yes" id="btn-yes">כן! 💕</button>
+            <button class="btn btn-no" id="btn-no">לא</button>
+        </div>
+    </div>
+
+    <div class="celebration-overlay" id="celebration">
+        <div class="celebration-content">
+            <h1 class="celebration-title">יש!</h1>
+            <p class="celebration-message">אני אוהב אותך!</p>
+            <div id="confetti-container"></div>
+        </div>
+    </div>
+
+    <!-- Audio for celebration -->
+    <audio id="love-song" preload="auto">
+        <source src="song.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
